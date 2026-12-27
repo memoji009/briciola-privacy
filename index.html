@@ -1,8 +1,8 @@
+<!DOCTYPE html>
+<html lang="it">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Privacy di Briciola</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
 <style>
 /* Layout: a single readable column; a short "in breve" card first, then numbered legal sections. */
 :root{
@@ -37,7 +37,7 @@ a{color:var(--raspberry)}
 <main>
   <header>
     <h1>Privacy di Briciola</h1>
-    <p class="meta">App per il ciclo, la pillola e la gravidanza · Versione di prova 0.1 · Ultimo aggiornamento: 24 ottobre 2026</p>
+    <p class="meta">App per il ciclo, la pillola e la gravidanza · Ultimo aggiornamento: 27 dicembre 2026</p>
   </header>
 
   <div class="brief">
@@ -45,10 +45,10 @@ a{color:var(--raspberry)}
     <ul>
       <li>Tutto quello che scrivi in Briciola resta sul tuo iPhone. Non abbiamo server e non riceviamo i tuoi dati.</li>
       <li>Non serve nessun account. Niente pubblicità, niente tracciamento, niente vendita di dati.</li>
-      <li>Le risposte dell'assistente sono calcolate sul telefono con Apple Intelligence.</li>
-      <li>Se lo scegli, Briciola legge da Salute di Apple giorni di ciclo, sintomi e minuti di allenamento. Non scrive nulla in Salute e quei dati restano sul telefono.</li>
+      <li>Le risposte dell'assistente sono calcolate sul telefono (con Apple Intelligence, sugli iPhone che la supportano).</li>
+      <li>Se lo scegli, Briciola legge da Salute di Apple giorni di ciclo, sintomi, minuti di allenamento e temperatura (basale o del polso con Apple Watch). Non scrive nulla in Salute e quei dati restano sul telefono.</li>
       <li>Il resoconto per il medico esce dal telefono solo se sei tu a condividerlo.</li>
-      <li>Se qualcosa non funziona puoi mandarci una segnalazione tecnica: parte solo se la invii tu e non contiene i tuoi dati sulla salute.</li>
+      <li>Nella versione di prova puoi mandarci una segnalazione tecnica: parte solo se la invii tu e non contiene i tuoi dati sulla salute.</li>
       <li>Puoi cancellare tutto in qualsiasi momento da Impostazioni › Cancella tutti i dati.</li>
     </ul>
   </div>
@@ -56,7 +56,7 @@ a{color:var(--raspberry)}
   <section>
     <h2><span class="n">1</span>Chi è responsabile</h2>
     <p>Briciola è sviluppata da Riccardo Pozzilli. Per qualsiasi domanda sulla privacy puoi scrivere a <a href="mailto:briciola.app@gmail.com">briciola.app@gmail.com</a>.</p>
-    <p>Visto che i dati che inserisci nell'app non ci arrivano mai, per quei dati non siamo titolari del trattamento: restano sotto il tuo controllo, sul tuo dispositivo. Siamo invece responsabili dei pochi dati descritti al punto 7, legati alla fase di prova.</p>
+    <p>Visto che i dati che inserisci nell'app non ci arrivano mai, per quei dati non siamo titolari del trattamento: restano sotto il tuo controllo, sul tuo dispositivo. Siamo invece responsabili dei pochi dati tecnici descritti al punto 7.</p>
   </section>
 
   <section>
@@ -64,11 +64,13 @@ a{color:var(--raspberry)}
     <p>Nell'app puoi segnare: date e intensità del ciclo, sanguinamenti, perdite, sintomi, rapporti, farmaci, la pillola che usi e quando la prendi, i dati della gravidanza (date, pressione, peso, movimenti del bambino, contrazioni), le note personali e i messaggi della chat.</p>
     <p>Sono dati sulla salute e sulla vita sessuale, cioè dati particolarmente delicati (articolo 9 del Regolamento europeo GDPR). Per questo Briciola li tiene solo in un file all'interno dell'app, sul tuo iPhone, protetto dalla cifratura di iOS: è leggibile solo quando il telefono è stato sbloccato con il tuo codice.</p>
     <p class="note">Se usi il backup di iCloud o del computer, il backup del telefono comprende anche i dati di Briciola. Quel backup è gestito da Apple secondo le sue regole sulla privacy, e puoi disattivarlo dalle Impostazioni dell'iPhone.</p>
+    <p><strong>Copia su iCloud (facoltativa, spenta finché non la attivi).</strong> Se la attivi, Briciola mette una copia dei tuoi dati nel tuo account iCloud, nello spazio riservato all'app. Prima di partire la copia viene cifrata sul telefono con una chiave che resta nel tuo Portachiavi iCloud: solo i tuoi dispositivi con lo stesso Apple ID possono aprirla, non Apple e non noi. Serve a ritrovare i dati se cambi iPhone o reinstalli Briciola. Spegnendola dalle Impostazioni di Briciola viene cancellata la copia scritta da questo iPhone; una copia scritta da un altro tuo iPhone resta finché non la spegni anche lì.</p>
+    <p><strong>Esporta e importa.</strong> Da Impostazioni › Copia dei dati puoi creare un file con tutti i tuoi dati e salvarlo dove vuoi tu (File, AirDrop, email a te stessa). Il file non è cifrato: conservalo in un posto sicuro. Importandolo, Briciola lo legge solo sul telefono.</p>
   </section>
 
   <section>
     <h2><span class="n">3</span>L'assistente Briciola</h2>
-    <p><strong>Salute di Apple.</strong> Solo se tocchi «Importa da Salute» e dai il permesso, Briciola legge da Salute i giorni di ciclo, lo spotting, alcuni sintomi (crampi, mal di testa, gonfiore, seno dolente, acne, umore, stanchezza, nausea) e i minuti di allenamento settimanali. Li usa sul telefono per completare il calendario, i consigli e il resoconto. Non scrive nulla in Salute, non li invia a noi né a terzi e non li usa per pubblicità. Puoi revocare il permesso in Impostazioni › Salute › Accesso ai dati.</p>
+    <p><strong>Salute di Apple.</strong> Solo se tocchi «Importa da Salute» e dai il permesso, Briciola legge da Salute i giorni di ciclo, lo spotting, alcuni sintomi (crampi, mal di testa, gonfiore, seno dolente, acne, umore, stanchezza, nausea) i minuti di allenamento settimanali e la temperatura (quella basale e quella del polso misurata da Apple Watch). Li usa sul telefono per completare il calendario, le previsioni, i consigli e il resoconto. Non scrive nulla in Salute, non li invia a noi né a terzi e non li usa per pubblicità. Puoi revocare il permesso in Impostazioni › Salute › Accesso ai dati.</p>
     <p>Sugli iPhone che supportano Apple Intelligence (iOS 26 o successivo), le risposte della chat e la sintesi delle note sono generate dal modello di Apple che funziona direttamente sul telefono. Le tue domande e i tuoi dati non vengono inviati né a noi né a server esterni per ottenere la risposta.</p>
     <p>Sugli altri iPhone l'app usa risposte già scritte, contenute nell'app.</p>
   </section>
@@ -76,6 +78,7 @@ a{color:var(--raspberry)}
   <section>
     <h2><span class="n">4</span>Sveglie e notifiche</h2>
     <p>Le sveglie per la pillola sono programmate dal sistema dell'iPhone. Il testo che compare è «È l'ora della pillola». Se non vuoi che si legga sulla schermata di blocco, puoi nascondere le anteprime da Impostazioni › Notifiche.</p>
+    <p>Il widget e i pulsanti del Centro di Controllo usano una piccola copia dei dati del giorno (il testo del widget, il giorno della compressa o del ciclo da segnare), che resta sul tuo iPhone accanto all'app. I pulsanti funzionano solo con il telefono sbloccato. Il nome dei pulsanti del Centro di Controllo («Briciola · Fatto», «Briciola · Inizio») si vede anche a telefono bloccato.</p>
   </section>
 
   <section>
@@ -94,30 +97,33 @@ a{color:var(--raspberry)}
   </section>
 
   <section>
-    <h2><span class="n">7</span>Durante la prova con TestFlight</h2>
-    <p>La versione di prova è distribuita con TestFlight, il servizio di Apple. Quando partecipi al test, Apple ci mette a disposizione:</p>
+    <h2><span class="n">7</span>Rapporti sui blocchi e versione di prova</h2>
+    <p><b>Versione dell'App Store.</b> Se nelle impostazioni di iOS hai scelto di condividere le analisi con gli sviluppatori, Apple ci invia i rapporti sui blocchi dell'app con alcune informazioni tecniche sul dispositivo (modello, versione di iOS), senza i tuoi dati. Puoi cambiare questa scelta in Impostazioni › Privacy e sicurezza › Analisi e miglioramenti.</p>
+    <p><b>Versione di prova (TestFlight).</b> Chi partecipa al test riceve una versione di prova distribuita con TestFlight, il servizio di Apple. In questo caso Apple ci mette a disposizione:</p>
     <ul>
       <li>il nome e l'indirizzo email con cui ti sei iscritta al test, se ti abbiamo invitata via email;</li>
       <li>i rapporti sui blocchi dell'app e alcune informazioni tecniche sul dispositivo (modello, versione di iOS);</li>
       <li>i commenti e gli screenshot che scegli di inviarci tramite TestFlight.</li>
     </ul>
-    <p>Inoltre, sul telefono l'app tiene un <b>registro tecnico</b> degli errori (per esempio una sveglia che non è stata programmata) e conserva i rapporti di blocco che iOS le consegna. Il registro non contiene date del ciclo, sintomi, note o messaggi della chat. Resta sul telefono finché non scegli di inviarcelo da Impostazioni › Segnala un problema: prima dell'invio puoi leggerne il contenuto, escluderlo o svuotarlo.</p>
-    <p>Usiamo queste informazioni solo per correggere errori e migliorare l'app, sulla base del tuo consenso a partecipare al test. Prima di inviare uno screenshot controlla che non mostri dati che non vuoi condividere. Conserviamo i commenti per la durata della fase di prova e al massimo 12 mesi. La raccolta da parte di Apple segue la <a href="https://www.apple.com/it/legal/privacy/" rel="noopener">privacy policy di Apple</a>.</p>
+    <p>Inoltre, sul telefono l'app tiene un <b>registro tecnico</b> degli errori (per esempio una sveglia che non è stata programmata) e conserva i rapporti di blocco che iOS le consegna. Il registro non contiene date del ciclo, sintomi, note o messaggi della chat. Resta sul telefono. Nella versione di prova puoi scegliere di inviarcelo da Impostazioni › Segnala un problema: prima dell'invio puoi leggerne il contenuto, escluderlo o svuotarlo.</p>
+    <p>Usiamo queste informazioni solo per correggere errori e migliorare l'app, sulla base della tua scelta di condividere le analisi o di partecipare al test. Prima di inviare uno screenshot controlla che non mostri dati che non vuoi condividere. Conserviamo i commenti per la durata della fase di prova e al massimo 12 mesi. La raccolta da parte di Apple segue la <a href="https://www.apple.com/it/legal/privacy/" rel="noopener">privacy policy di Apple</a>.</p>
   </section>
 
   <section>
     <h2><span class="n">8</span>Cancellare i dati</h2>
-    <p>In Briciola: Impostazioni › Cancella tutti i dati. Puoi anche eliminare l'app: insieme all'app vengono eliminati i suoi dati sul telefono. Per i commenti inviati durante la prova, scrivici e li cancelliamo.</p>
+    <p>In Briciola: Impostazioni › Cancella tutti i dati; se hai attivato la copia su iCloud, scegli «Cancella anche la copia su iCloud» per togliere anche quella. Puoi anche eliminare l'app: insieme all'app vengono eliminati i suoi dati sul telefono, ma la copia su iCloud e la sua chiave nel Portachiavi di iCloud restano. Per cancellarle, prima di eliminare l'app usa «Cancella anche la copia su iCloud»; se l'hai già eliminata, reinstallala e fai lo stesso. Per i commenti inviati durante la prova, scrivici e li cancelliamo.</p>
   </section>
 
   <section>
     <h2><span class="n">9</span>I tuoi diritti</h2>
-    <p>Per i dati del punto 7 puoi chiederci in ogni momento di vederli, correggerli, cancellarli, limitarne l'uso o opporti, e puoi ritirare il consenso uscendo dal test (articoli 15–22 GDPR). Se ritieni che i tuoi dati siano trattati in modo scorretto puoi rivolgerti al <a href="https://www.garanteprivacy.it" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
+    <p>Per i dati del punto 7 puoi chiederci in ogni momento di vederli, correggerli, cancellarli, limitarne l'uso o opporti, e puoi ritirare il consenso disattivando la condivisione delle analisi in iOS o uscendo dal test (articoli 15–22 GDPR). Se ritieni che i tuoi dati siano trattati in modo scorretto puoi rivolgerti al <a href="https://www.garanteprivacy.it" rel="noopener">Garante per la protezione dei dati personali</a>.</p>
   </section>
 
   <section>
-    <h2><span class="n">10</span>Ragazze minorenni</h2>
-    <p>Briciola può essere usata anche da ragazze minorenni, perché non raccoglie dati. Per partecipare al test con TestFlight sotto i 14 anni serve il consenso di un genitore. Per dubbi su contraccezione e salute intima, i consultori familiari offrono ascolto gratuito anche alle minorenni.</p>
+    <h2><span class="n">10</span>Età</h2>
+    <p>Nell'App Store Briciola è indicata <strong>dai 16 anni in su</strong>, perché contiene molte informazioni su salute, farmaci, contraccezione e sessualità. Briciola non chiede l'età per usarla e non raccoglie dati, quindi non c'è un consenso da dare.</p>
+    <p>Se hai meno di 16 anni, ti consigliamo di usarla con un adulto di cui ti fidi e di parlare di quello che leggi con il medico o con il consultorio familiare, che offre ascolto gratuito e riservato anche alle minorenni.</p>
+    <p>Le dosi dei farmaci nella guida valgono dai 12 anni e oltre i 40 kg; il naprossene dai 16 anni, il paracetamolo da 1000 mg dai 16 anni e sopra i 50 kg. Sotto i 12 anni o i 40 kg, Briciola ti manda dal farmacista o dal medico. Per partecipare al test con TestFlight sotto i 14 anni serve il consenso di un genitore.</p>
   </section>
 
   <section>

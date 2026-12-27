@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Assistenza di Briciola</title>
+<meta name="description" content="Aiuto per l'app Briciola: sveglia, previsioni, copia dei dati e come scriverci.">
+<style>
+/* Layout: a single readable column; a short "in breve" card first, then numbered legal sections. */
+:root{
+  --bg:#faf5f7;--card:#ffffff;--blush:#fbeef3;--raspberry:#b42860;--ink:#33141f;--ink-soft:#7d5868;--line:#f0e1e7;
+  --f-display:ui-rounded,"SF Pro Rounded","Nunito",system-ui,sans-serif;
+  --f-body:-apple-system,BlinkMacSystemFont,"Nunito Sans","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#140b10;--card:#21131a;--blush:#2c1822;--raspberry:#f27aa8;--ink:#fbecf2;--ink-soft:#c3a1b1;--line:#35202b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#140b10;--card:#21131a;--blush:#2c1822;--raspberry:#f27aa8;--ink:#fbecf2;--ink-soft:#c3a1b1;--line:#35202b;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+main{max-width:680px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 64px;display:flex;flex-direction:column;gap:28px}
+h1{font:800 40px/1.1 var(--f-display);margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font:800 21px/1.25 var(--f-display);margin:0 0 8px;text-wrap:balance}
+p,ul{margin:0 0 10px}
+ul{padding-left:20px}
+li{margin-bottom:6px}
+.meta{color:var(--ink-soft);font-size:15px}
+.brief{background:var(--card);border-radius:24px;padding:22px 24px;box-shadow:0 1px 2px rgba(51,20,31,.05),0 8px 24px -14px rgba(180,40,96,.25)}
+.brief h2{color:var(--raspberry)}
+.brief ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:10px;margin:0}
+.brief li{display:flex;gap:12px;align-items:flex-start;margin:0}
+.brief li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--raspberry);margin-top:9px}
+section{border-top:1px solid var(--line);padding-top:22px}
+section h2 .n{color:var(--raspberry);margin-right:6px}
+.note{background:var(--blush);border-radius:16px;padding:14px 16px;font-size:16px}
+a{color:var(--raspberry)}
+.todo{background:#fff3c4;color:#5a4300;border-radius:6px;padding:0 6px;font-weight:700}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .todo{background:#4a3a00;color:#ffe48a}}
+:root[data-theme="dark"] .todo{background:#4a3a00;color:#ffe48a}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font:800 18px/1.35 var(--f-display);cursor:pointer;padding:12px 0;min-height:44px;box-sizing:border-box}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--raspberry);outline-offset:3px;border-radius:6px}
+details p:last-child,details ul:last-child{margin-bottom:16px}
+.scrivi{display:inline-block;background:var(--raspberry);color:var(--card);font:800 18px/1.3 var(--f-display);text-decoration:none;border-radius:999px;padding:14px 24px;margin:4px 0 12px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Assistenza di Briciola</h1>
+    <p class="meta">App per il ciclo, la pillola e la gravidanza</p>
+  </header>
+
+  <div class="brief">
+    <h2>Stai male adesso?</h2>
+    <p>In emergenza chiama il <a href="tel:112">112</a>: per esempio se perdi molto sangue e ti gira la testa, svieni, hai dolore al petto, fai fatica a respirare o hai un dolore improvviso e fortissimo.</p>
+    <p>Se riempi un assorbente ogni ora, o hai dolore alla pancia con febbre, chiama subito il medico o la guardia medica, o vai al pronto soccorso.</p>
+    <p><strong>In gravidanza</strong> chiama subito la sala parto o il 112 se perdi sangue o liquido, hai dolore forte o febbre alta, mal di testa con disturbi della vista, contrazioni regolari prima delle 37 settimane, o se il bambino si muove meno.</p>
+    <p>Qui non diamo consigli medici e non leggiamo le email in tempo reale.</p>
+  </div>
+
+  <div>
+    <h2>Scrivici</h2>
+    <a class="scrivi" href="mailto:briciola.app@gmail.com?subject=Assistenza%20Briciola">briciola.app@gmail.com</a>
+    <p>Dicci cosa stavi facendo, che iPhone hai e la versione di iOS. <strong>Non mandarci dati sulla tua salute</strong>, e controlla che non si vedano negli screenshot.</p>
+  </div>
+
+  <div>
+    <h2>Le domande più comuni</h2>
+<details><summary>La sveglia della pillola non suona</summary>
+<p>Prima cosa: se l'ora è passata, controlla il blister e, se serve, prendi o recupera la compressa seguendo il foglietto. Poi guarda qui.</p>
+<ul><li><strong>Con iOS 26 o successivo</strong> Briciola usa la sveglia di sistema, che suona anche in silenzioso. Serve il tuo permesso: apri Impostazioni dell'iPhone, cerca Briciola e accendi le sveglie.</li>
+<li><strong>Con iOS 17 e 18, o senza quel permesso,</strong> la sveglia arriva come notifica: tieni accesi notifiche, suoni e notifiche urgenti di Briciola. Con il telefono in silenzioso non suona.</li>
+<li>Apri Briciola almeno una volta a settimana: così le sveglie dei giorni dopo restano programmate.</li>
+<li>Se stai guardando i dati di esempio, le sveglie sono ferme: tocca «Torna ai miei dati».</li>
+<li>Nessuna sveglia è infallibile: tieni anche un secondo promemoria.</li></ul>
+</details>
+<details><summary>Ho dimenticato una compressa</summary>
+<p>Dipende dalla pillola e dal giorno del blister. Segna nella scheda Pillola quello che hai preso davvero: Briciola ti dice cosa fare. Vale sempre il foglietto della tua pillola; se hai un dubbio chiedi al farmacista, e intanto usa il preservativo.</p>
+<p>Se negli ultimi giorni hai avuto rapporti senza preservativo, anche prima di saltarla, senti subito il farmacista o il medico: la contraccezione d'emergenza funziona meglio prima la prendi.</p>
+</details>
+<details><summary>La previsione del ciclo non torna</summary>
+<p>È una stima, non una data certa, e all'inizio l'intervallo è largo. Di solito si restringe segnando più cicli; se sono irregolari può restare largo. Puoi aggiungere anche quelli passati, o importarli da Salute. Il calendario non è un metodo contraccettivo.</p>
+<p>Se sei in ritardo e potresti essere incinta, fai un test. Se hai anche dolore da un lato della pancia o perdite di sangue, senti oggi stesso il medico o il pronto soccorso, qualunque sia il risultato. Se il dolore è forte o ti gira la testa, chiama il 112.</p>
+</details>
+<details><summary>Cambio iPhone: come porto i miei dati?</summary>
+<p>Prima di cambiare telefono, apri Impostazioni di Briciola, alla voce «Copia dei dati».</p>
+<ul><li><strong>Copia su iCloud:</strong> è spenta finché non la accendi tu, ed è cifrata. Sul telefono nuovo servono lo stesso Apple ID e il Portachiavi iCloud attivo: Briciola ti propone di ripristinarla.</li>
+<li><strong>Esporta i miei dati:</strong> crea un file da salvare dove vuoi e da riaprire con «Importa da un file». Il file non è cifrato: tienilo in un posto sicuro.</li></ul>
+<p>Poi controlla l'ora della pillola e ridai il permesso per le sveglie. Non cancellare il vecchio telefono finché non vedi i tuoi dati su quello nuovo.</p>
+<p>Noi non abbiamo una copia: senza una di queste due, o un backup dell'iPhone, non possiamo recuperare i dati.</p>
+</details>
+<details><summary>Come cancello tutto?</summary>
+<p>Impostazioni di Briciola › «Cancella tutti i dati». Se hai acceso la copia su iCloud, scegli «Cancella anche la copia su iCloud». Fallo prima di eliminare l'app: eliminandola, la copia su iCloud resta.</p>
+</details>
+<details><summary>Una risposta della chat è sbagliata</summary>
+<p>Può succedere: le risposte sono automatiche e non sostituiscono il medico. Se la questione riguarda la tua salute, senti prima il medico o il farmacista.</p>
+<p>Poi, se vuoi, scrivici cosa hai chiesto in parole generali e cosa non andava nella risposta. Non serve mandarci i tuoi dati sulla salute.</p>
+</details>
+<details><summary>Quali iPhone vanno bene?</summary>
+<p>Tutti quelli con iOS 17 o successivo. Briciola è gratuita, senza account e senza pubblicità.</p>
+</details>
+  </div>
+
+  <p class="meta">Briciola non è un medico e non fa diagnosi. <a href="../">Come proteggiamo i tuoi dati</a></p>
+</main>
+</body>
+</html>
